@@ -1,0 +1,5589 @@
+{
+  "IsSuccess": true,
+  "Connections": [
+    {
+      "Id": "1",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "1A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-1",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1514,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "2",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "1T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-1",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1514,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "3",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "2A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-2",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1498,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "4",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "2T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-2",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1498,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "5",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "3A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-3",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1482,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "6",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "3T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-3",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1482,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "7",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "4A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-4",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1466,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "8",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "4T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-4",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1466,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "9",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "5A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-5",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1450,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "10",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "5T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-5",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1450,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "11",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "6A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-6",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1434,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "12",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "6T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-6",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1434,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "13",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "7A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-7",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1418,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "14",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "7T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-7",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1418,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "15",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "8A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-8",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1402,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "16",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "8T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-8",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1402,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "17",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "9A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-9",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1386,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "18",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "9T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-9",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1386,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "19",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "10A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-10",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1370,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "20",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "10T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-10",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1370,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "21",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "11A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-11",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1354,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "22",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "11T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-11",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1354,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "23",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "12A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-12",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1338,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "24",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "12T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-12",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1338,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "25",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "13A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-13",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1322,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "26",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "13T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-13",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1322,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "27",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "14A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-14",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1306,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "28",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "14T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-14",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1306,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "29",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "15A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-15",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1290,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "30",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "15T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-15",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1290,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "31",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "16A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-16",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1274,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "32",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "16T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-16",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1274,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "33",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "PS1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "1+",
+        "TerminalNumber": "1+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 468,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "34",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "PS1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "1-",
+        "TerminalNumber": "1-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 663,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "35",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "PS2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "2+",
+        "TerminalNumber": "2+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 460,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "36",
+      "Source": {
+        "ElementName": "1A-AI1",
+        "WiringDirection": "PS2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "2-",
+        "TerminalNumber": "2-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 655,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "37",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "2A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-1",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1482,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "38",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "2E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-1",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1482,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "39",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "4A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-2",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1498,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "40",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "4E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-2",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1498,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "41",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "6A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-3",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1514,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "42",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "6E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-3",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1514,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "43",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "8A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-4",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1530,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "44",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "8E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-4",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1530,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "45",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "10A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-5",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1546,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "46",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "10E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-5",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1546,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "47",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "12A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-6",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1562,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "48",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "12E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-6",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1562,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "49",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "14A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-7",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1578,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "50",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "14E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-7",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1578,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "51",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "16A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-8",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1594,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "52",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "16E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO1-8",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1594,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "53",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "22A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "17+",
+        "TerminalNumber": "17+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1310,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "54",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "22E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "17-",
+        "TerminalNumber": "17-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1345,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "55",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "24A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "18+",
+        "TerminalNumber": "18+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1318,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "56",
+      "Source": {
+        "ElementName": "1E-AO1",
+        "WiringDirection": "24E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "18-",
+        "TerminalNumber": "18-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1337,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "57",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "17A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-17",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1189,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "58",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "17T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-17",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1189,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "59",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "18A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-18",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1173,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "60",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "18T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-18",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1173,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "61",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "19A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-19",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1157,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "62",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "19T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-19",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1157,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "63",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "24A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-24",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1141,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "64",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "24T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-24",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1141,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "65",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "25A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-25",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1125,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "66",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "25T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-25",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1125,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "67",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "26A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-26",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1109,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "68",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "26T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-26",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1109,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "69",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "27A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-27",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1093,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "70",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "27T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-27",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1093,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "71",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "28A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-28",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1077,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "72",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "28T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI1-28",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1077,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "73",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "PS1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "3+",
+        "TerminalNumber": "3+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 695,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "74",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "PS1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "3-",
+        "TerminalNumber": "3-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 890,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "75",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "PS2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "4+",
+        "TerminalNumber": "4+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 687,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "76",
+      "Source": {
+        "ElementName": "2A-AI1",
+        "WiringDirection": "PS2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "4-",
+        "TerminalNumber": "4-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 882,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "77",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "2A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-1",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2287,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "78",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "2E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-1",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2287,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "79",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "4A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-2",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2271,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "80",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "4E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-2",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2271,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "81",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "6A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-3",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2255,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "82",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "6E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-3",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2255,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "83",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "8A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-4",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2239,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "84",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "8E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-4",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2239,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "85",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "10A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-5",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "86",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "10E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-5",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "87",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "12A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-6",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "88",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "12E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AO2-6",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "89",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "22A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "19+",
+        "TerminalNumber": "19+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1657,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "90",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "22E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "19-",
+        "TerminalNumber": "19-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1461,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "91",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "24A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "20+",
+        "TerminalNumber": "20+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1665,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "92",
+      "Source": {
+        "ElementName": "2E-AO2",
+        "WiringDirection": "24E",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "20-",
+        "TerminalNumber": "20-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1469,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "93",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "1A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-1",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1251,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "94",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "1T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-1",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1251,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "95",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "2A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-2",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1235,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "96",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "2T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-2",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1235,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "97",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "3A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-3",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1219,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "98",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "3T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-3",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1219,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "99",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "4A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-4",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1203,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "100",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "4T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-4",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1203,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "101",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "5A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-5",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1187,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "102",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "5T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-5",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1187,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "103",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "6A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-6",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1171,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "104",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "6T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-6",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1171,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "105",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "7A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-7",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1155,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "106",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "7T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-7",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1155,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "107",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "8A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-8",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1139,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "108",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "8T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-8",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1139,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "109",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "9A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-9",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1123,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "110",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "9T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-9",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1123,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "111",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "10A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-10",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1107,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "112",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "10T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-10",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1107,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "113",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "PS1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "5+",
+        "TerminalNumber": "5+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 882,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "114",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "PS1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "5-",
+        "TerminalNumber": "5-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1077,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "115",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "PS2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "6+",
+        "TerminalNumber": "6+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 874,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "116",
+      "Source": {
+        "ElementName": "3A-AI2",
+        "WiringDirection": "PS2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "6-",
+        "TerminalNumber": "6-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1069,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "117",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "17A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-17",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1272,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "118",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "17T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-17",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1272,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "119",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "18A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-18",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1256,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "120",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "18T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-18",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1256,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "121",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "19A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-19",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1240,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "122",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "19T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-19",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1240,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "123",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "21A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-21",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1224,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "124",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "21T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-21",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1224,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "125",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "22A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-22",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1208,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "126",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "22T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-22",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1208,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "127",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "23A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-23",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1192,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "128",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "23T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-23",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1192,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "129",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "24A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-24",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1176,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "130",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "24T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-24",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1176,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "131",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "25A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-25",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1186,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "132",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "25T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-25",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1186,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "133",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "26A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-26",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1202,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "134",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "26T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-26",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1202,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "135",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "27A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-27",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1218,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "136",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "27T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-27",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1218,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "137",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "28A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-28",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1234,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "138",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "28T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-28",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1234,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "139",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "29A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-29",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1250,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "140",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "29T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-29",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1250,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "141",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "30A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-30",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1266,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "142",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "30T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-30",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1266,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "143",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "31A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-31",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1282,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "144",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "31T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI2-31",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1282,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "145",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "PS1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "7+",
+        "TerminalNumber": "7+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1062,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "146",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "PS1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "7-",
+        "TerminalNumber": "7-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1253,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "147",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "PS2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "8+",
+        "TerminalNumber": "8+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1070,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "148",
+      "Source": {
+        "ElementName": "4A-AI2",
+        "WiringDirection": "PS2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "8-",
+        "TerminalNumber": "8-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1245,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "151",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "2A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-2",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2175,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "152",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "2T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-2",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2175,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "153",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "3A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-3",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2159,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "154",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "3T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-3",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2159,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "155",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "4A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-4",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2143,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "156",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "4T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-4",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2143,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "157",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "5A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-5",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2127,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "158",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "5T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-5",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2127,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "159",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "6A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-6",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2111,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "160",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "6T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-6",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2111,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "161",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "PS1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "9+",
+        "TerminalNumber": "9+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 779,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "162",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "PS1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "9-",
+        "TerminalNumber": "9-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 582,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "163",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "PS2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "10+",
+        "TerminalNumber": "10+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 787,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "164",
+      "Source": {
+        "ElementName": "5A-AI3",
+        "WiringDirection": "PS2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "10-",
+        "TerminalNumber": "10-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 590,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "165",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "17A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-17",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2016,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "166",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "17T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-17",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2016,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "167",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "18A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-18",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2000,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "168",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "18T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-18",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2000,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "169",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "19A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-19",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1984,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "170",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "19T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-19",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1984,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "171",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "21A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-21",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1952,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "172",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "21T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI3-21",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1952,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "175",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "PS1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "11+",
+        "TerminalNumber": "11+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1022,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "176",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "PS1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "11-",
+        "TerminalNumber": "11-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 826,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "177",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "PS2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "12+",
+        "TerminalNumber": "12+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1030,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "178",
+      "Source": {
+        "ElementName": "6A-AI3",
+        "WiringDirection": "PS2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "12-",
+        "TerminalNumber": "12-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 834,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "179",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "1A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-1",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2133,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "180",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "1T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-1",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2133,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "181",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "2A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-2",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2117,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "182",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "2T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-2",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2117,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "183",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "3A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-3",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2101,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "184",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "3T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-3",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2101,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "185",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "4A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-4",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2085,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "186",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "4T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-4",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2085,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "187",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "5A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-5",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2069,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "188",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "5T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-5",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2069,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "189",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "6A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-6",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2053,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "190",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "6T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-6",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2053,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "191",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "PS1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "13+",
+        "TerminalNumber": "13+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1245,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "192",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "PS1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "13-",
+        "TerminalNumber": "13-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1049,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "193",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "PS2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "14+",
+        "TerminalNumber": "14+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1253,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "194",
+      "Source": {
+        "ElementName": "7A-AI4",
+        "WiringDirection": "PS2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "14-",
+        "TerminalNumber": "14-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1057,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "195",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "17A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-17",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2201,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "196",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "17T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-17",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2201,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "197",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "18A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-18",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2185,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "198",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "18T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-18",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2185,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "199",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "19A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-19",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2169,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "200",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "19T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-19",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2169,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "201",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "20A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-20",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2153,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "202",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "20T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-20",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2153,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "203",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "21A",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-21",
+        "WiringDirection": "11",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2137,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "204",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "21T-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "IB-AI4-21",
+        "WiringDirection": "12",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2137,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "OG",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "205",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "PS1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "15+",
+        "TerminalNumber": "15+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1439,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "206",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "PS1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "15-",
+        "TerminalNumber": "15-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1243,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "207",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "PS2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "16+",
+        "TerminalNumber": "16+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1447,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "208",
+      "Source": {
+        "ElementName": "8A-AI4",
+        "WiringDirection": "PS2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "16-",
+        "TerminalNumber": "16-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1251,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "209",
+      "Source": {
+        "ElementName": "IB-AI1-1",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "1+",
+        "TerminalNumber": "1+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 638,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "210",
+      "Source": {
+        "ElementName": "IB-AI1-1",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "1-",
+        "TerminalNumber": "1-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "211",
+      "Source": {
+        "ElementName": "IB-AI1-16",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "2+",
+        "TerminalNumber": "2+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 886,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "212",
+      "Source": {
+        "ElementName": "IB-AI1-16",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "2-",
+        "TerminalNumber": "2-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 655,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "213",
+      "Source": {
+        "ElementName": "IB-AI1-17",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "3+",
+        "TerminalNumber": "3+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 924,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "214",
+      "Source": {
+        "ElementName": "IB-AI1-17",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "3-",
+        "TerminalNumber": "3-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 693,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "215",
+      "Source": {
+        "ElementName": "IB-AI1-28",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "4+",
+        "TerminalNumber": "4+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1044,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "216",
+      "Source": {
+        "ElementName": "IB-AI1-28",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "4-",
+        "TerminalNumber": "4-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 813,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "217",
+      "Source": {
+        "ElementName": "IB-AI2-1",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "5+",
+        "TerminalNumber": "5+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1080,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "218",
+      "Source": {
+        "ElementName": "IB-AI2-1",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "5-",
+        "TerminalNumber": "5-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 849,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "219",
+      "Source": {
+        "ElementName": "IB-AI2-10",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "6+",
+        "TerminalNumber": "6+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1232,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "220",
+      "Source": {
+        "ElementName": "IB-AI2-10",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "6-",
+        "TerminalNumber": "6-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1001,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "221",
+      "Source": {
+        "ElementName": "IB-AI2-17",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "7+",
+        "TerminalNumber": "7+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1266,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "222",
+      "Source": {
+        "ElementName": "IB-AI2-17",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "7-",
+        "TerminalNumber": "7-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1035,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "223",
+      "Source": {
+        "ElementName": "IB-AI2-31",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "8+",
+        "TerminalNumber": "8+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1482,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "224",
+      "Source": {
+        "ElementName": "IB-AI2-31",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "8-",
+        "TerminalNumber": "8-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1251,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "227",
+      "Source": {
+        "ElementName": "IB-AI3-6",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "10+",
+        "TerminalNumber": "10+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 436,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "228",
+      "Source": {
+        "ElementName": "IB-AI3-6",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "10-",
+        "TerminalNumber": "10-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 597,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "229",
+      "Source": {
+        "ElementName": "IB-AI3-17",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "11+",
+        "TerminalNumber": "11+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 481,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "230",
+      "Source": {
+        "ElementName": "IB-AI3-17",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "11-",
+        "TerminalNumber": "11-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 624,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "233",
+      "Source": {
+        "ElementName": "IB-AI4-1",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "13+",
+        "TerminalNumber": "13+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 588,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "234",
+      "Source": {
+        "ElementName": "IB-AI4-1",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "13-",
+        "TerminalNumber": "13-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 699,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "235",
+      "Source": {
+        "ElementName": "IB-AI4-6",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "14+",
+        "TerminalNumber": "14+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 676,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "236",
+      "Source": {
+        "ElementName": "IB-AI4-6",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "14-",
+        "TerminalNumber": "14-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 771,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "237",
+      "Source": {
+        "ElementName": "IB-AI4-17",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "15+",
+        "TerminalNumber": "15+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 713,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "238",
+      "Source": {
+        "ElementName": "IB-AI4-17",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "15-",
+        "TerminalNumber": "15-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 792,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "239",
+      "Source": {
+        "ElementName": "IB-AI4-21",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "16+",
+        "TerminalNumber": "16+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 785,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "240",
+      "Source": {
+        "ElementName": "IB-AI4-21",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "16-",
+        "TerminalNumber": "16-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 848,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "241",
+      "Source": {
+        "ElementName": "IB-AO1-1",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "17+",
+        "TerminalNumber": "17+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1586,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "242",
+      "Source": {
+        "ElementName": "IB-AO1-1",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "17-",
+        "TerminalNumber": "17-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1355,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "243",
+      "Source": {
+        "ElementName": "IB-AO1-8",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "18+",
+        "TerminalNumber": "18+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1706,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "244",
+      "Source": {
+        "ElementName": "IB-AO1-8",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "18-",
+        "TerminalNumber": "18-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 1475,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "245",
+      "Source": {
+        "ElementName": "IB-AO2-1",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "19+",
+        "TerminalNumber": "19+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 845,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "246",
+      "Source": {
+        "ElementName": "IB-AO2-1",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "19-",
+        "TerminalNumber": "19-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 860,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "247",
+      "Source": {
+        "ElementName": "IB-AO2-4",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "20+",
+        "TerminalNumber": "20+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 901,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "248",
+      "Source": {
+        "ElementName": "IB-AO2-4",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "20-",
+        "TerminalNumber": "20-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 900,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "249",
+      "Source": {
+        "ElementName": "IB-AO2-5",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "21+",
+        "TerminalNumber": "21+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 3043,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "250",
+      "Source": {
+        "ElementName": "IB-AO2-5",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "21-",
+        "TerminalNumber": "21-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2812,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "251",
+      "Source": {
+        "ElementName": "IB-AO2-6",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "22+",
+        "TerminalNumber": "22+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 3067,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "252",
+      "Source": {
+        "ElementName": "IB-AO2-6",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S22",
+        "WiringDirection": "22-",
+        "TerminalNumber": "22-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 2836,
+      "CompensationLength": 0,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 1.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "253",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "11+",
+        "TerminalNumber": "11+",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "30+",
+        "TerminalNumber": "30+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 520,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 2.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "254",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "1+",
+        "TerminalNumber": "1+",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "1+",
+        "TerminalNumber": "1+",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 2.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "255",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "11-",
+        "TerminalNumber": "11-",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "30-",
+        "TerminalNumber": "30-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 573,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 2.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "256",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "1-",
+        "TerminalNumber": "1-",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "S21",
+        "WiringDirection": "1-",
+        "TerminalNumber": "1-",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 2.5,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "257",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "1+",
+        "TerminalNumber": "1+",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "Z1A",
+        "WiringDirection": "OUT1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 532,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "258",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "1-",
+        "TerminalNumber": "1-",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "Z1A",
+        "WiringDirection": "OUT1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 544,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "259",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "9+",
+        "TerminalNumber": "9+",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "Z1A",
+        "WiringDirection": "OUT2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 596,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "260",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "9-",
+        "TerminalNumber": "9-",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "Z1A",
+        "WiringDirection": "OUT2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 480,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "261",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "12+",
+        "TerminalNumber": "12+",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "Z1B",
+        "WiringDirection": "OUT1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 654,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "262",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "12-",
+        "TerminalNumber": "12-",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "Z1B",
+        "WiringDirection": "OUT1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "263",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "20+",
+        "TerminalNumber": "20+",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "Z1B",
+        "WiringDirection": "OUT2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 718,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "264",
+      "Source": {
+        "ElementName": "S01",
+        "WiringDirection": "20-",
+        "TerminalNumber": "20-",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "Z1B",
+        "WiringDirection": "OUT2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 470,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "265",
+      "Source": {
+        "ElementName": "Z1A",
+        "WiringDirection": "IN1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "ZD1A",
+        "WiringDirection": "V1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "266",
+      "Source": {
+        "ElementName": "Z1A",
+        "WiringDirection": "IN1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "ZD1A",
+        "WiringDirection": "V1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "267",
+      "Source": {
+        "ElementName": "Z1A",
+        "WiringDirection": "IN2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "ZD1A",
+        "WiringDirection": "V2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "268",
+      "Source": {
+        "ElementName": "Z1A",
+        "WiringDirection": "IN2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "ZD1A",
+        "WiringDirection": "V2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "269",
+      "Source": {
+        "ElementName": "Z1B",
+        "WiringDirection": "IN1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "ZD1B",
+        "WiringDirection": "V1+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "270",
+      "Source": {
+        "ElementName": "Z1B",
+        "WiringDirection": "IN1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "ZD1B",
+        "WiringDirection": "V1-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "271",
+      "Source": {
+        "ElementName": "Z1B",
+        "WiringDirection": "IN2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "ZD1B",
+        "WiringDirection": "V2+",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "RD",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "272",
+      "Source": {
+        "ElementName": "Z1B",
+        "WiringDirection": "IN2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "ZD1B",
+        "WiringDirection": "V2-",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "BK",
+      "CrossSectionArea": 4,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    },
+    {
+      "Id": "273",
+      "Source": {
+        "ElementName": "ZD1A",
+        "WiringDirection": "13",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "Target": {
+        "ElementName": "ZD1B",
+        "WiringDirection": "14",
+        "TerminalNumber": "",
+        "LineNameDirection": ""
+      },
+      "CalculatedLength": 430,
+      "CompensationLength": 200,
+      "WireColorOrNumber": "GY",
+      "CrossSectionArea": 1,
+      "IsCalculated": true,
+      "ErrorMessage": null
+    }
+  ],
+  "Errors": [
+    "连接 149 找不到目标元件位置: IB-AI3-1",
+    "连接 173 找不到目标元件位置: IB-AI3-22",
+    "连接 174 找不到目标元件位置: IB-AI3-22",
+    "连接 226 找不到源元件位置: IB-AI3-1",
+    "连接 225 找不到源元件位置: IB-AI3-1",
+    "连接 231 找不到源元件位置: IB-AI3-22",
+    "连接 232 找不到源元件位置: IB-AI3-22",
+    "连接 150 找不到目标元件位置: IB-AI3-1"
+  ],
+  "Statistics": {
+    "TotalConnections": 273,
+    "SuccessfulCalculations": 265,
+    "FailedCalculations": 8,
+    "TotalLength": 0,
+    "TotalWireLength": 346150,
+    "CalculationTimeMs": 26,
+    "CalculationTime": "2025-08-14T15:13:57.2532571+08:00"
+  }
+}
